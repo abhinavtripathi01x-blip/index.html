@@ -1,0 +1,294 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>For Palak Shukla ❤️</title>
+
+<style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Georgia', serif;
+    background: linear-gradient(135deg,#1c1028,#49244d,#a34e78);
+    color: white;
+    text-align: center;
+    overflow-x: hidden;
+}
+
+section {
+    min-height: 100vh;
+    padding: 80px 20px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+.hero h1 {
+    font-size: clamp(38px,8vw,65px);
+    margin: 20px;
+    color: #ffb6d5;
+}
+
+.hero p {
+    font-size: 19px;
+    line-height: 1.8;
+}
+
+.heart {
+    font-size: 75px;
+    animation: beat 1s infinite;
+}
+
+@keyframes beat {
+    50% { transform: scale(1.25); }
+}
+
+.btn {
+    margin: 15px;
+    padding: 15px 30px;
+    border: none;
+    border-radius: 30px;
+    background: #ff8fbd;
+    color: #35152e;
+    font-size: 17px;
+    cursor: pointer;
+    transition: .3s;
+    font-weight: bold;
+}
+
+.btn:hover {
+    transform: scale(1.08);
+    background: white;
+}
+
+.card {
+    background: rgba(255,255,255,.10);
+    border: 1px solid rgba(255,255,255,.2);
+    backdrop-filter: blur(12px);
+    padding: 35px;
+    max-width: 650px;
+    width: 100%;
+    border-radius: 25px;
+    margin: 20px auto;
+    box-shadow: 0 10px 40px rgba(0,0,0,.2);
+}
+
+h2 {
+    color: #ffb6d5;
+    font-size: 35px;
+    margin-bottom: 25px;
+}
+
+.card p {
+    font-size: 18px;
+    line-height: 1.9;
+}
+
+.memory {
+    font-size: 45px;
+    margin: 15px;
+}
+
+#response {
+    font-size: 22px;
+    color: #ffc5dc;
+    margin: 20px;
+    line-height: 1.6;
+}
+
+footer {
+    padding: 30px;
+    color: #ffc5dc;
+}
+
+.floating {
+    position: fixed;
+    bottom: -30px;
+    animation: floatUp 7s linear forwards;
+    pointer-events: none;
+    z-index: 10;
+}
+
+@keyframes floatUp {
+    to {
+        transform: translateY(-110vh) rotate(360deg);
+        opacity: 0;
+    }
+}
+
+button:focus-visible {
+    outline: 3px solid white;
+    outline-offset: 4px;
+}
+
+</style>
+</head>
+
+<body>
+
+<section class="hero">
+    <div class="heart">💗</div>
+    <p>A Little Something Made With Love</p>
+
+    <h1>I'm Sorry, Palak ❤️</h1>
+
+    <p>
+        To someone who means more to me
+        than words can ever explain.
+    </p>
+
+    <button class="btn" onclick="scrollToSection('letter')">
+        Open Your Surprise ✨
+    </button>
+</section>
+
+<section id="letter">
+    <h2>My Heartfelt Apology 💌</h2>
+
+    <div class="card">
+        <p>
+            Dear Palak Shukla,
+            <br><br>
+            I know that I made a mistake, and I
+            genuinely regret hurting you.
+            <br><br>
+            Maybe I cannot change what happened,
+            but I promise to learn from it.
+            <br><br>
+            You are not just an ordinary friend.
+            You are someone truly special in my life.
+            <br><br>
+            I never wanted to become the reason
+            behind your sadness.
+            <br><br>
+            I'm not asking you to forget everything
+            instantly. I just hope you can give me
+            a chance to make things better.
+            <br><br>
+            I'm genuinely sorry. ❤️
+            <br><br>
+            Always your friend,
+            <br>
+            Shiva
+        </p>
+    </div>
+</section>
+
+<section>
+    <h2>Our Friendship Is Special 🌸</h2>
+
+    <div class="card">
+        <div class="memory">🫶 💕 🌷</div>
+        <p>
+            Some friendships are too beautiful
+            to lose over a mistake.
+            <br><br>
+            Every laugh, every conversation,
+            and every little moment matters.
+            <br><br>
+            I hope we can create many more
+            beautiful memories together.
+        </p>
+    </div>
+</section>
+
+<section>
+    <h2>One Little Promise 🤝</h2>
+
+    <div class="card">
+        <p>
+            I promise to:
+            <br><br>
+            💗 Respect your feelings.<br>
+            🌸 Understand you better.<br>
+            🫶 Never take our friendship for granted.<br>
+            ❤️ Try to become a better friend.
+        </p>
+    </div>
+</section>
+
+<section>
+    <h2>Can You Forgive Me? 🥺</h2>
+
+    <div class="card">
+        <div class="heart">💖</div>
+
+        <p>
+            I know forgiveness takes time.
+            <br>
+            But if your heart allows it,
+            can we start again?
+        </p>
+
+        <button class="btn" onclick="forgive()">
+            Yes, I Forgive You ❤️
+        </button>
+
+        <button class="btn" onclick="wait()">
+            I Need Some Time 🌷
+        </button>
+
+        <div id="response"></div>
+    </div>
+</section>
+
+<footer>
+    Made with lots of love ❤️<br>
+    Especially for Palak Shukla<br>
+    <br>
+    Some people are worth every sincere apology. 🌙
+</footer>
+
+<script>
+
+function scrollToSection(id) {
+    document.getElementById(id).scrollIntoView({
+        behavior: "smooth"
+    });
+}
+
+function forgive() {
+    document.getElementById("response").innerHTML =
+    "You just made my day! 🥹❤️<br>Thank you for giving our friendship another chance. You are special!";
+    hearts();
+}
+
+function wait() {
+    document.getElementById("response").innerHTML =
+    "I understand, Palak. Take all the time you need. ❤️<br>I will respect your feelings and your space.";
+}
+
+function hearts() {
+    for(let i=0; i<25; i++) {
+        createHeart();
+    }
+}
+
+function createHeart() {
+    const heart = document.createElement("div");
+    heart.className = "floating";
+    heart.innerHTML = ["❤️","💕","💗","🌸","✨"][Math.floor(Math.random()*5)];
+    heart.style.left = Math.random()*100 + "vw";
+    heart.style.fontSize = (15 + Math.random()*25) + "px";
+    heart.style.animationDuration = (4 + Math.random()*4) + "s";
+
+    document.body.appendChild(heart);
+
+    setTimeout(() => heart.remove(), 8000);
+}
+
+setInterval(() => {
+    if(Math.random() > .5) createHeart();
+}, 1200);
+
+</script>
+
+</body>
+</html>
