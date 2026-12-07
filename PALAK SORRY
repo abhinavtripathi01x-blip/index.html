@@ -4,7 +4,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>For Palak Shukla ❤️</title>
+<title>For Palak ❤️</title>
 
 <style>
 * {
@@ -15,280 +15,269 @@
 
 body {
     font-family: 'Georgia', serif;
-    background: linear-gradient(135deg,#1c1028,#49244d,#a34e78);
-    color: white;
+    background: linear-gradient(135deg,#ffe0eb,#fff0f5,#fbd4e5);
+    color: #71364e;
     text-align: center;
     overflow-x: hidden;
 }
 
 section {
+    padding: 65px 20px;
+}
+
+.hero {
     min-height: 100vh;
-    padding: 80px 20px;
     display: flex;
     flex-direction: column;
     justify-content: center;
     align-items: center;
+    padding: 25px;
 }
 
 .hero h1 {
-    font-size: clamp(38px,8vw,65px);
-    margin: 20px;
-    color: #ffb6d5;
+    font-size: clamp(38px,9vw,65px);
+    color: #d63384;
+    animation: fade 2s ease;
 }
 
 .hero p {
     font-size: 19px;
-    line-height: 1.8;
+    margin: 20px;
 }
 
-.heart {
-    font-size: 75px;
-    animation: beat 1s infinite;
-}
-
-@keyframes beat {
-    50% { transform: scale(1.25); }
-}
-
-.btn {
-    margin: 15px;
-    padding: 15px 30px;
+button {
+    background: #e75480;
+    color: white;
     border: none;
+    padding: 14px 28px;
     border-radius: 30px;
-    background: #ff8fbd;
-    color: #35152e;
-    font-size: 17px;
+    font-size: 16px;
+    margin: 10px;
     cursor: pointer;
-    transition: .3s;
-    font-weight: bold;
+    box-shadow: 0 5px 15px #e7548050;
 }
 
-.btn:hover {
-    transform: scale(1.08);
-    background: white;
-}
-
-.card {
-    background: rgba(255,255,255,.10);
-    border: 1px solid rgba(255,255,255,.2);
-    backdrop-filter: blur(12px);
-    padding: 35px;
-    max-width: 650px;
-    width: 100%;
-    border-radius: 25px;
-    margin: 20px auto;
-    box-shadow: 0 10px 40px rgba(0,0,0,.2);
+button:hover {
+    transform: scale(1.06);
 }
 
 h2 {
-    color: #ffb6d5;
-    font-size: 35px;
+    color: #d63384;
+    font-size: 32px;
     margin-bottom: 25px;
 }
 
-.card p {
-    font-size: 18px;
-    line-height: 1.9;
-}
-
-.memory {
-    font-size: 45px;
-    margin: 15px;
-}
-
-#response {
-    font-size: 22px;
-    color: #ffc5dc;
-    margin: 20px;
-    line-height: 1.6;
-}
-
-footer {
+.card {
+    background: #ffffffb8;
     padding: 30px;
-    color: #ffc5dc;
+    border-radius: 25px;
+    max-width: 650px;
+    margin: auto;
+    box-shadow: 0 8px 30px #d6338420;
+    line-height: 1.8;
 }
 
-.floating {
+.gallery {
+    display: grid;
+    grid-template-columns: repeat(auto-fit,minmax(140px,1fr));
+    gap: 15px;
+    max-width: 800px;
+    margin: auto;
+}
+
+.gallery img {
+    width: 100%;
+    height: 200px;
+    object-fit: cover;
+    border-radius: 18px;
+    box-shadow: 0 5px 15px #0002;
+    transition: .3s;
+}
+
+.gallery img:hover {
+    transform: scale(1.04);
+}
+
+#gift {
+    display: none;
+    font-size: 24px;
+    margin: 25px auto;
+    animation: fade 1s;
+}
+
+.heart {
     position: fixed;
     bottom: -30px;
-    animation: floatUp 7s linear forwards;
+    animation: float 6s linear infinite;
     pointer-events: none;
-    z-index: 10;
+    z-index: 5;
 }
 
-@keyframes floatUp {
+@keyframes float {
     to {
         transform: translateY(-110vh) rotate(360deg);
         opacity: 0;
     }
 }
 
-button:focus-visible {
-    outline: 3px solid white;
-    outline-offset: 4px;
+@keyframes fade {
+    from {opacity: 0; transform: translateY(20px);}
+    to {opacity: 1; transform: translateY(0);}
 }
 
+footer {
+    padding: 30px;
+    background: #f8c9dc;
+}
 </style>
 </head>
 
 <body>
 
-<section class="hero">
-    <div class="heart">💗</div>
-    <p>A Little Something Made With Love</p>
+<!-- MUSIC -->
+<audio id="music" loop>
+    <source src="music.mp3" type="audio/mpeg">
+</audio>
 
-    <h1>I'm Sorry, Palak ❤️</h1>
+<div class="hero">
+    <h1>Hey Palak! ❤️</h1>
+    <p>I have something special to tell you...</p>
+    <button onclick="startWebsite()">Open My Heart 💌</button>
+    <button onclick="toggleMusic()" id="musicBtn">🎵 Play Music</button>
+</div>
 
-    <p>
-        To someone who means more to me
-        than words can ever explain.
+<section id="welcome">
+    <h2>A Little Message For You 🌸</h2>
+    <div class="card">
+        <p>
+            Dear Palak Shukla ❤️,<br><br>
+            You are not just my best friend.
+            You are someone truly special in my life.
+            I know I made a mistake, and I am genuinely
+            sorry for hurting you.
+            <br><br>
+            I never wanted to make you feel bad.
+            Sometimes I make mistakes, but that doesn't
+            mean your friendship is less important to me.
+            <br><br>
+            I hope one day you can forgive me. 🥺
+        </p>
+    </div>
+</section>
+
+<section>
+    <h2>Our Beautiful Memories 📸</h2>
+    <p style="margin-bottom:25px">
+        Some moments are too special to forget ❤️
     </p>
 
-    <button class="btn" onclick="scrollToSection('letter')">
-        Open Your Surprise ✨
-    </button>
+    <div class="gallery">
+        <img src="photos/photo1.jpg" alt="Memory 1">
+        <img src="photos/photo2.jpg" alt="Memory 2">
+        <img src="photos/photo3.jpg" alt="Memory 3">
+        <img src="photos/photo4.jpg" alt="Memory 4">
+    </div>
 </section>
 
-<section id="letter">
-    <h2>My Heartfelt Apology 💌</h2>
-
+<section>
+    <h2>I'm Really Sorry 🥺</h2>
     <div class="card">
         <p>
-            Dear Palak Shukla,
+            Palak, I don't expect everything to become
+            normal instantly.
             <br><br>
-            I know that I made a mistake, and I
-            genuinely regret hurting you.
+            I just want you to know that your smile,
+            happiness and friendship matter to me.
             <br><br>
-            Maybe I cannot change what happened,
-            but I promise to learn from it.
+            I promise to understand my mistakes
+            and try to become a better friend.
             <br><br>
-            You are not just an ordinary friend.
-            You are someone truly special in my life.
-            <br><br>
-            I never wanted to become the reason
-            behind your sadness.
-            <br><br>
-            I'm not asking you to forget everything
-            instantly. I just hope you can give me
-            a chance to make things better.
-            <br><br>
-            I'm genuinely sorry. ❤️
-            <br><br>
-            Always your friend,
-            <br>
-            Shiva
+            No pressure to forgive me.
+            Take your time. ❤️
         </p>
     </div>
 </section>
 
 <section>
-    <h2>Our Friendship Is Special 🌸</h2>
+    <h2>A Little Surprise For You 🎁</h2>
+    <p>There is something hidden here...</p>
+    <button onclick="showGift()">Open Your Gift 🎀</button>
 
-    <div class="card">
-        <div class="memory">🫶 💕 🌷</div>
-        <p>
-            Some friendships are too beautiful
-            to lose over a mistake.
-            <br><br>
-            Every laugh, every conversation,
-            and every little moment matters.
-            <br><br>
-            I hope we can create many more
-            beautiful memories together.
-        </p>
+    <div id="gift">
+        💝🌷💗<br><br>
+        Dear Palak,<br>
+        You deserve all the happiness in the world!<br>
+        Keep smiling, Bestie! ❤️<br><br>
+        One genuine sorry, from the heart.
     </div>
 </section>
 
 <section>
-    <h2>One Little Promise 🤝</h2>
-
+    <h2>One Last Thing 💗</h2>
     <div class="card">
-        <p>
-            I promise to:
-            <br><br>
-            💗 Respect your feelings.<br>
-            🌸 Understand you better.<br>
-            🫶 Never take our friendship for granted.<br>
-            ❤️ Try to become a better friend.
+        <h3>Can we start again? 🥺</h3>
+        <p style="margin:20px">
+            No arguments, no misunderstandings,
+            just the same beautiful friendship.
         </p>
-    </div>
-</section>
-
-<section>
-    <h2>Can You Forgive Me? 🥺</h2>
-
-    <div class="card">
-        <div class="heart">💖</div>
-
-        <p>
-            I know forgiveness takes time.
-            <br>
-            But if your heart allows it,
-            can we start again?
-        </p>
-
-        <button class="btn" onclick="forgive()">
-            Yes, I Forgive You ❤️
+        <button onclick="alert('Sending you lots of love and a big sorry! ❤️')">
+            Sending You A Hug 🤗
         </button>
-
-        <button class="btn" onclick="wait()">
-            I Need Some Time 🌷
-        </button>
-
-        <div id="response"></div>
     </div>
 </section>
 
 <footer>
-    Made with lots of love ❤️<br>
-    Especially for Palak Shukla<br>
-    <br>
-    Some people are worth every sincere apology. 🌙
+    Made with ❤️ just for Palak<br>
+    <p style="margin-top:10px">From your Best Friend</p>
 </footer>
 
 <script>
+let musicPlaying = false;
 
-function scrollToSection(id) {
-    document.getElementById(id).scrollIntoView({
-        behavior: "smooth"
-    });
+function startWebsite() {
+    document.getElementById("welcome")
+        .scrollIntoView({behavior:"smooth"});
 }
 
-function forgive() {
-    document.getElementById("response").innerHTML =
-    "You just made my day! 🥹❤️<br>Thank you for giving our friendship another chance. You are special!";
-    hearts();
-}
+function toggleMusic() {
+    const music = document.getElementById("music");
+    const btn = document.getElementById("musicBtn");
 
-function wait() {
-    document.getElementById("response").innerHTML =
-    "I understand, Palak. Take all the time you need. ❤️<br>I will respect your feelings and your space.";
-}
-
-function hearts() {
-    for(let i=0; i<25; i++) {
-        createHeart();
+    if (!musicPlaying) {
+        music.play().then(() => {
+            musicPlaying = true;
+            btn.innerHTML = "⏸ Pause Music";
+        }).catch(() => {
+            alert("Please add music.mp3 to your website folder.");
+        });
+    } else {
+        music.pause();
+        musicPlaying = false;
+        btn.innerHTML = "🎵 Play Music";
     }
+}
+
+function showGift() {
+    document.getElementById("gift").style.display = "block";
 }
 
 function createHeart() {
     const heart = document.createElement("div");
-    heart.className = "floating";
-    heart.innerHTML = ["❤️","💕","💗","🌸","✨"][Math.floor(Math.random()*5)];
+    heart.className = "heart";
+    heart.innerHTML = ["❤️","💗","💕","🌸"][Math.floor(Math.random()*4)];
     heart.style.left = Math.random()*100 + "vw";
-    heart.style.fontSize = (15 + Math.random()*25) + "px";
-    heart.style.animationDuration = (4 + Math.random()*4) + "s";
+    heart.style.fontSize = (15+Math.random()*20)+"px";
+    heart.style.animationDuration = (4+Math.random()*4)+"s";
 
     document.body.appendChild(heart);
 
-    setTimeout(() => heart.remove(), 8000);
+    setTimeout(() => heart.remove(),8000);
 }
 
-setInterval(() => {
-    if(Math.random() > .5) createHeart();
-}, 1200);
-
+setInterval(createHeart,600);
 </script>
 
 </body>
 </html>
+
+
